@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figure 1</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #4672f6;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 50px);
+            grid-template-rows: repeat(3, 50px);
+        }
+
+        /* Pétale en haut (s'étend sur les 2 premières colonnes) */
+        #top {
+            grid-column: 1 / 3;
+            grid-row: 1 / 2;
+            background-color: #ffffff;
+            border-radius: 50px 50px 0 0;
+        }
+
+        /* Pétale à droite (s'étend sur les 2 premières lignes) */
+        #right {
+            grid-column: 3 / 4;
+            grid-row: 1 / 3;
+            background-color: #ffffff;
+            border-radius: 0 50px 50px 0;
+        }
+
+        /* Carré central bleu */
+        #center {
+            grid-column: 2 / 3;
+            grid-row: 2 / 3;
+            background-color: #4672f6;
+        }
+
+        /* Pétale à gauche (s'étend sur les 2 dernières lignes) */
+        #left {
+            grid-column: 1 / 2;
+            grid-row: 2 / 4;
+            background-color: #ffffff;
+            border-radius: 50px 0 0 50px;
+        }
+
+        /* Pétale en bas (s'étend sur les 2 dernières colonnes) */
+        #bottom {
+            grid-column: 2 / 4;
+            grid-row: 3 / 4;
+            background-color: #ffffff;
+            border-radius: 0 0 50px 50px;
+        }
+    </style>
+</head>
+<body>
+    <section class="container">
+        <div id="left"></div>
+        <div id="top"></div>
+        <div id="center"></div>
+        <div id="bottom"></div>
+        <div id="right"></div>
+    </section>
+</body>
+</html>
