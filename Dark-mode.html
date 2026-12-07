@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figure 2</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #542362;
+        }
+
+        /* Pilule jaune */
+        #outer {
+            width: 180px;
+            height: 75px;
+            background-color: #f9e66f;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            padding: 0 10px;
+            box-sizing: border-box;
+        }
+
+        /* Cercle violet à gauche */
+        #circle {
+            width: 55px;
+            height: 55px;
+            background-color: #542362;
+            border-radius: 50%;
+            position: relative;
+        }
+
+        /* Croissant de lune créé grâce au box-shadow */
+        #moon {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            box-shadow: -6px 5px 0 0 #f9e66f;
+            position: absolute;
+            top: 9px;
+            left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div id="circle">
+            <div id="moon"></div>
+        </div>
+    </div>
+</body>
+</html>
